@@ -1,0 +1,10 @@
+### Get all todos
+GET http://127.0.0.1:8001/api/todos/
+
+### Create a new todo
+POST http://127.0.0.1:8001/api/todos/create
+Content-Type: application/json
+
+{
+    "text": "Buy shoes"
+}

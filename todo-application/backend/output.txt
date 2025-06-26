@@ -1,0 +1,26 @@
+
+[1mBenchmarking FastAPI (1000 req, 100 concurrent)...[0m
+---------------------------------
+Framework: FastAPI
+Total time: 3.974157279 seconds
+Throughput: 251.62 req/s
+Concurrency: 100
+---------------------------------
+
+[1mBenchmarking Django (1000 req, 100 concurrent)...[0m
+---------------------------------
+Framework: Django
+Total time: 9.113345269 seconds
+Throughput: 109.72 req/s
+Concurrency: 100
+---------------------------------
+
+[1mBenchmarking Flask (1000 req, 100 concurrent)...[0m
+---------------------------------
+Framework: Flask
+Total time: 5.987454004 seconds
+Throughput: 167.01 req/s
+Concurrency: 100
+---------------------------------
+
+Benchmark complete!
