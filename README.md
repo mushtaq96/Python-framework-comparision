@@ -26,6 +26,14 @@ git clone https://github.com/syedmehdimushtaq.bok/python-todo-framework-benchmar
 cd todo-application/backend
 pip install -r requirements.txt
 ```
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+# On Windows
+venv\Scripts\activate
+# On Linux/Mac
+source venv/bin/activate
 
 ## Running the Applications
 
@@ -87,3 +95,5 @@ python visualize.py < output.txt
     "text": "Buy shoes"
   }
   ```
+
+![alt text](Folder Structure.png)
