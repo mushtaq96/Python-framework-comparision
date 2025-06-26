@@ -70,7 +70,7 @@ python manage.py runserver 8001
 ./benchmark.sh > output.txt
 ```
 
-![alt text](Architecture.png)
+![alt text](Benchmark Architecture.png)
 
 2. Generate visualizations:
 ```bash
