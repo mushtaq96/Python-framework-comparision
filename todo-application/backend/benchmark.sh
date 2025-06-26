@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # Config
-REQUESTS=100 # Number of requests to send
-CONCURRENCY=10  # Concurrency level, simultaneous requests
+REQUESTS=1000 # Number of requests to send
+CONCURRENCY=100  # Concurrency level, simultaneous requests
 TEST_DATA='{"text": "Test todo"}'  # Payload for POST requests
 
 # Clear files
