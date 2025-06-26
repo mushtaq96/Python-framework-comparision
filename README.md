@@ -21,21 +21,29 @@ python-todo-framework-benchmark/
 git clone https://github.com/syedmehdimushtaq.bok/python-todo-framework-benchmark.git
 ```
 
-2. Install dependencies:
+2. Create virtual environment
 ```bash
-cd todo-application/backend
-pip install -r requirements.txt
-```
-# Create virtual environment
-python -m venv venv
-
+python -m venv .venv
 # Activate virtual environment
 # On Windows
 venv\Scripts\activate
 # On Linux/Mac
 source venv/bin/activate
+```
+
+3. Install dependencies:
+```bash
+cd todo-application/backend
+pip install -r requirements.txt
+```
+
+
 
 ## Running the Applications
+
+![alt text](Folder Structure.png)
+
+Before running the benchmark script, ensure all three servers are running:
 
 1. FastAPI (port 8000):
 ```bash
@@ -61,6 +69,8 @@ python manage.py runserver 8001
 ```bash
 ./benchmark.sh > output.txt
 ```
+
+![alt text](Architecture.png)
 
 2. Generate visualizations:
 ```bash
@@ -96,4 +106,3 @@ python visualize.py < output.txt
   }
   ```
 
-![alt text](Folder Structure.png)
