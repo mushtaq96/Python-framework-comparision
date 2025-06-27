@@ -115,16 +115,16 @@ python visualize.py < output.txt
 FastAPI's features make it particularly suitable for Dopla's German AI processing system:
 
 1. **High-Performance Processing**
-- Efficient handling of concurrent document processing
-- Fast response times for real-time bid analysis
-- Scalable architecture for large document volumes
+ - Efficient handling of concurrent document processing
+ - Fast response times for real-time bid analysis
+ - Scalable architecture for large document volumes
 
 2. **Modern Integration**
-- Easy integration with Large language models
-- Efficient API endpoints for bid data
-- Strong typing for reliable data processing
+ - Easy integration with Large language models
+ - Efficient API endpoints for bid data
+ - Strong typing for reliable data processing
 
 3. **Development Efficiency**
-- Rapid prototyping for new features
-- Automatic documentation for API endpoints
-- Modern async support for concurrent operations
+ - Rapid prototyping for new features
+ - Automatic documentation for API endpoints
+ - Modern async support for concurrent operations
